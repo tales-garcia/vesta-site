@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Cliente - Vesta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --vesta-blue: #0d2e4e;
+        }
+
+        .login-section {
+            min-height: calc(100vh - 76px);
+        }
+
+        .login-image {
+            background: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80') no-repeat center center;
+            background-size: cover;
+            position: relative;
+        }
+
+        .login-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(13, 46, 78, 0.4);
+        }
+
+        .btn-vesta {
+            background-color: var(--vesta-blue);
+            color: white;
+            border: none;
+            padding: 12px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        .btn-vesta:hover {
+            background-color: #082038;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .forgot-link {
+            color: var(--vesta-blue);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm py-3" style="background-color: #0d2e4e;">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">VESTA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-medium">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="imoveis.html">Imóveis</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre Nós</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                </ul>
+                <a href="login.html" class="btn btn-light text-primary fw-bold ms-3 px-4 rounded-pill">Área do Cliente</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row login-section">
+            
+            <div class="col-md-6 px-0 d-none d-md-block login-image">
+                <div class="d-flex align-items-center justify-content-center h-100 position-relative" style="z-index: 2;">
+                    <div class="text-white text-center p-5">
+                        <h2 class="display-5 fw-bold mb-3">Bem-vindo de volta!</h2>
+                        <p class="lead">Acompanhe seus imóveis, propostas e agendamentos em um só lugar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 bg-white d-flex align-items-center justify-content-center">
+                <div class="w-100 p-4 p-md-5" style="max-width: 550px;">
+                    
+                    <div class="text-center mb-5">
+                        <h3 class="fw-bold fs-2" style="color: #0d2e4e;">Acesse sua Conta</h3>
+                        <p class="text-muted">Entre com suas credenciais para continuar.</p>
+                    </div>
+
+                    <form>
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                            <label for="floatingInput">Endereço de Email</label>
+                        </div>
+                        
+                        <div class="form-floating mb-3">
+                            <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                            <label for="floatingPassword">Senha</label>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                                <label class="form-check-label text-muted small" for="flexCheckDefault">
+                                    Lembrar de mim
+                                </label>
+                            </div>
+                            <a href="#" class="forgot-link">Esqueceu a senha?</a>
+                        </div>
+
+                        <button class="btn btn-vesta w-100 mb-3 rounded-pill" type="submit">ENTRAR</button>
+                        
+                        <div class="text-center position-relative my-4">
+                            <hr class="text-muted">
+                            <span class="position-absolute top-50 start-50 translate-middle px-3 bg-white text-muted small">OU</span>
+                        </div>
+
+                        <button class="btn btn-outline-secondary w-100 rounded-pill d-flex align-items-center justify-content-center gap-2" type="button">
+                            <i class="bi bi-google"></i> Entrar com Google
+                        </button>
+
+                    </form>
+
+                    <p class="text-center mt-5 text-muted small">
+                        Ainda não tem uma conta? <a href="#" class="fw-bold text-decoration-none" style="color: #0d2e4e;">Cadastre-se</a>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
